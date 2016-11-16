@@ -1,6 +1,9 @@
 # Table of Contents
 * [Sponge](#sponge)
     * [Nucleus](#nucleus)
+# Bukkit
+## Essentials
+In the config of essentials, set `change-displayname` to `false`
 
 # Sponge
 ## Nucleus
