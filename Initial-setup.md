@@ -18,7 +18,8 @@ The first thing you should do is download and add the plugin to your server.
 * Start the server once to generate the default config and language files
 
 # Custom messages
-Every single message send to players can be found in a language file. You can change them to your likings.
+Every single message send to players can be found in a language file. You can change them to your likings.  
+**IMPORTANT** The /nick unlock command should have a link to your webstore  
 
 Keep in mind that version 1.0.0 only supports english but may change in the future.
 
