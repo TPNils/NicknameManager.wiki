@@ -10,5 +10,4 @@ This wiki will cover everything you need to know about this plugin as a player a
 
 ## For players
 * [Commands](https://github.com/spyproof/NicknameManager/wiki/Command-&-permissions)
-* Colour codes
-* Neat tips and tricks
+* [Neat tips and tricks](https://github.com/spyproof/NicknameManager/wiki/Tips-and-tricks)
