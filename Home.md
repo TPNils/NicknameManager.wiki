@@ -6,7 +6,7 @@ This wiki will cover everything you need to know about this plugin as a player a
 * [Command, features & permissions](https://github.com/spyproof/NicknameManager/wiki/Command-&-permissions)
 * [Compatibility with other plugins](https://github.com/spyproof/NicknameManager/wiki/Compatibility-with-other-plugins)
 * Important things that you need to know
-* Performance
+* [Performance](https://github.com/spyproof/NicknameManager/wiki/Performance)
 * [Reporting issues](https://github.com/spyproof/NicknameManager/issues)
 
 ## For players
