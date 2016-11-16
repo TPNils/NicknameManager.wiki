@@ -1,19 +1,9 @@
-Go to section
-* [Hello](#hello)  
-* [Hello World](#hello-world)
-* [Another section](#new-section)    <-- it's called 'Another section' in this list but refers to 'New section'
-
-
-## Hello
-### Hello World
-## New section
-
 # Initial setup
 
 ## Table of Contents
-* [Installation](#Installation)
-* [Custom messages](#Custom-messages)
-* [Config](#Config)
+* [Installation](#installation)
+* [Custom messages](#custom-messages)
+* [Config](#config)
 
 ---
 ## Installation #
