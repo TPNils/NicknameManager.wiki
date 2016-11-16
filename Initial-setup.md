@@ -29,6 +29,8 @@ There is a single language file `lang.yml`. The highest node (for example `engli
 ## Sponge
 There are multiple files in the `lang` folder. Each file (for example `english.conf`) will contain all the messages for that language. You can change the language in the config file. Make sure the spelling the exacly the same (capital senative) as the file in the lang folder minus the extension.
 
+Sponge has full support for clickable and hover text. You can change every interaction as you wish. You can find hover and click examples in the default messages (the help message uses both). 
+
 # Config
 Down below you will find the default config layouts including explentation on what they do. Applying custom cooldowns is explained in the Command, features & permissions wiki page along side on how to bypass some config settings.  
 
