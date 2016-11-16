@@ -9,5 +9,5 @@ This wiki will cover everything you need to know about this plugin as a player a
 * [Reporting issues](https://github.com/spyproof/NicknameManager/issues)
 
 ## For players
-* [Commands](https://github.com/spyproof/NicknameManager/wiki/Command-&-permissions)
+* [Commands](https://github.com/spyproof/NicknameManager/wiki/Command-&-permissions#player-commands)
 * [Neat tips and tricks](https://github.com/spyproof/NicknameManager/wiki/Tips-and-tricks)
