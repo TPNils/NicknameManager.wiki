@@ -6,7 +6,7 @@
 * [Config](#Config)
 
 ---
-## Installation
+## Installation #
 The first thing you should do is download and add the plugin to your server.
 
 ### Bukkit
@@ -19,7 +19,7 @@ The first thing you should do is download and add the plugin to your server.
 * Upload the file to your server and place it in your mods folder
 * Start the server once to generate the default config and language files
 
-## Custom messages
+## Custom messages ##
 Every single message send to players can be found in a language file. You can change them to your likings.
 
 Keep in mind that version 1.0.0 only supports english but may change in the future.
