@@ -1,4 +1,4 @@
-# Welcome to the NicknameManager wiki!
+# Welcome to the Nickname Manager wiki!
 This wiki will cover everything you need to know about this plugin as a player and as a server owner.
 
 ## For server owners
