@@ -1,5 +1,11 @@
 # Initial setup
 
+## Table of Contents
+* [Installation](#Installation)
+* [Custom messages](#Custom-messages)
+* [Config](#Config)
+
+---
 ## Installation
 The first thing you should do is download and add the plugin to your server.
 
