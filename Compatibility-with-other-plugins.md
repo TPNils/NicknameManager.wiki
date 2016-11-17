@@ -12,8 +12,14 @@ In the config of essentials, set `change-displayname` to `false`
 ## Nucleus
 Github: https://github.com/NucleusPowered/Nucleus/releases  
 
-You will need to disable the `/nick` command of nucleus in the `commands.conf`
+You will need to disable the nickname modual in the `main.conf`
 
-> Confirmed with the underlaying setup
+> modules {  
+    ...  
+    nickname=DISABLED  
+    ...  
+}
+
+Confirmed with the underlaying setup
 
 * PEX -> with rank prefixes
