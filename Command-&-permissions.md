@@ -79,7 +79,7 @@ Gives the first 10 players that match the nickname you are looking for. This wil
 `/nick unlock`
 > nickmanager.player.generic
 
-Gives the first 10 players that match the nickname you are looking for. This will also search for offline players and does not cause lag for the server.
+Shows how to obrain nickname tokens. The message can be changed in the Language [Language files](https://github.com/spyproof/NicknameManager/wiki/Initial-setup#custom-messages).
 
 ## Admin/Moderator commands
 Aliases
