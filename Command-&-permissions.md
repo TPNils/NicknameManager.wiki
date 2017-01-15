@@ -152,22 +152,22 @@ It is suggested to give regular players these permissions, this is not mandatory
     * Gived access to all [player](#player-commands) commands
 * nickmanager.colors.\<colour>
     * Gived access to use a specific chat colour in the nickname
-    * nickmanager.colors.black
-    * nickmanager.colors.dark_blue
-    * nickmanager.colors.dark_green
-    * nickmanager.colors.dark_aqua
-    * nickmanager.colors.dark_red
-    * nickmanager.colors.dark_purple
-    * nickmanager.colors.gold
-    * nickmanager.colors.gray
-    * nickmanager.colors.dark_gray
-    * nickmanager.colors.blue
-    * nickmanager.colors.green
-    * nickmanager.colors.aqua
-    * nickmanager.colors.red
-    * nickmanager.colors.light_purple
-    * nickmanager.colors.yellow
-    * nickmanager.colors.white
+    * nickmanager.colours.black
+    * nickmanager.colours.dark_blue
+    * nickmanager.colours.dark_green
+    * nickmanager.colours.dark_aqua
+    * nickmanager.colours.dark_red
+    * nickmanager.colours.dark_purple
+    * nickmanager.colours.gold
+    * nickmanager.colours.gray
+    * nickmanager.colours.dark_gray
+    * nickmanager.colours.blue
+    * nickmanager.colours.green
+    * nickmanager.colours.aqua
+    * nickmanager.colours.red
+    * nickmanager.colours.light_purple
+    * nickmanager.colours.yellow
+    * nickmanager.colours.white
 * nickmanager.style.\<style>
     * Gived access to use a specific chat style in the nickname
     * nickmanager.style.obfuscated
